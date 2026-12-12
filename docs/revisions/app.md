@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="app.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fapp.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="app.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fapp.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-그림-자료--대화와-pdf를-연결하는-기본-앱"></a>
@@ -32,8 +31,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -124,15 +121,12 @@
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -227,15 +221,12 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -328,15 +319,12 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -427,15 +415,12 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -454,19 +439,15 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
-**그림 분석에서 언어 모델에 전달하는 정보는 탐지 성공·실패와 시각을 담은 텍스트입니다.**
+그림 분석에서 언어 모델에 전달하는 정보는 탐지 성공·실패와 시각을 담은 텍스트입니다.
 
 그림 원본이나 상세 좌표를 언어 모델이 직접 보는 요청과는 구분됩니다.
 
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -481,8 +462,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-입력--처리--출력"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
@@ -494,8 +473,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일별 역할
 
@@ -515,12 +492,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | :--- | :--- |
 | <a id="layout18-table-20-row-1"></a> [그림 자료/app.ipynb](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C/app.ipynb) | 셀 4: `build_pdf`<br>셀 5: `analyze_and_suggest`<br>셀 6: `ask_gpt` |
 
-
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -535,8 +509,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-준비와-사용-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행 순서
 
 1.
@@ -550,8 +522,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
 **화면의 탐지 성공은 검출 상자가 한 개 이상 있다는 뜻입니다.**
@@ -564,8 +534,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -577,8 +545,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -602,7 +568,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-23-row-5"></a> [그림 자료/미술치료 논문 그림 1.drawio](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C/%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%20%EB%85%BC%EB%AC%B8%20%EA%B7%B8%EB%A6%BC%201.drawio) | .drawio | 8310 | `0f0190e3df762ca02c17353022ab592577f9d170409b59b3bad71ec2f153afc4` |
 | <a id="layout18-table-23-row-6"></a> [그림 자료/미술치료 논문 그림 3.drawio](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C/%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%20%EB%85%BC%EB%AC%B8%20%EA%B7%B8%EB%A6%BC%203.drawio) | .drawio | 7609 | `efa11289474acf761f9c26baa4beb3f87e40e7e5dcf8836661a4655727c85cf4` |
 
-
 </details>
 
 ---
@@ -610,4 +575,3 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)
 
 </details>
-

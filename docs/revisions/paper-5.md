@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="paper-5.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-5.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="paper-5.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-5.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="️-5차--연구-본문과-서지-표기를-마무리한-최종-원고"></a>
@@ -33,8 +32,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
@@ -61,14 +58,13 @@
 | <a id="layout18-table-1-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-1-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
 
-
 그림을 올려 객체가 탐지됐는지 확인하고, 그 요약을 바탕으로 공감형 메시지와 PDF 보고서를 만드는 연구입니다. 여기서 PDF 보고서는 앱의 출력이며 논문 파일과 다릅니다.
 
 현재 게재 논문은 공식 DOI로 읽고 GitHub에 게재 PDF를 다시 올리지 않습니다.
 
 ### LEVEL 1 · 달라진 내용과 차수 관계
 
-**4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.**
+4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.
 
 원고의 날짜 표기와 공식 게재 URL 확인은 별도로 읽습니다.
 
@@ -125,15 +121,12 @@
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -161,14 +154,13 @@
 | <a id="layout18-table-5-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-5-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
 
-
 YOLO 객체 탐지와 GPT-4o-mini의 텍스트 생성을 Gradio 화면·보고서에 연결합니다. 논문 설계와 공개 앱의 실제 두 호출, 점수 시각화 노트북은 구분해야 합니다.
 
 객체 요약이 언어 모델에 전달되는 범위를 먼저 읽습니다.
 
 ### LEVEL 2 · 달라진 내용과 차수 관계
 
-**4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.**
+4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.
 
 원고의 날짜 표기와 공식 게재 URL 확인은 별도로 읽습니다.
 
@@ -229,15 +221,12 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -265,12 +254,11 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 | <a id="layout18-table-9-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-9-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
 
-
 게재본·기존 투고 원고·앱·평가 노트북을 대응해 읽는 자료입니다. 논문 보고값과 실제 구현 입력·출력의 범위를 확인합니다. 현재 게재본의 공식 링크와 과거 원고 개정 이력은 다른 자료입니다.
 
 ### LEVEL 3 · 달라진 내용과 차수 관계
 
-**4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.**
+4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.
 
 원고의 날짜 표기와 공식 게재 URL 확인은 별도로 읽습니다.
 
@@ -331,15 +319,12 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -367,12 +352,11 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-13-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-13-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
 
-
 시각 모델과 언어 모델을 탐지 요약 인터페이스로 연결한 설계입니다. 원고의 상담 입력 결합과 공개 앱의 독립 그림·질문 호출은 차이가 있습니다. 통합 보고서가 생긴다는 사실과 임상적 타당성은 별도 문제입니다.
 
 ### LEVEL 4 · 달라진 내용과 차수 관계
 
-**4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.**
+4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.
 
 원고의 날짜 표기와 공식 게재 URL 확인은 별도로 읽습니다.
 
@@ -431,15 +415,12 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -458,8 +439,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 이 안내는 해당 원고 단계에서 연구의 어떤 부분을 다듬었는지 설명합니다.
@@ -469,8 +448,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -482,12 +459,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-17-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-17-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
 
-
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -500,8 +474,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일별 역할
 
@@ -523,12 +495,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | :--- | :--- |
 | <a id="layout18-table-20-row-1"></a> [그림 자료/app.ipynb](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C/app.ipynb) | 셀 4: `build_pdf`<br>셀 5: `analyze_and_suggest`<br>셀 6: `ask_gpt` |
 
-
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -541,8 +510,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="usage"></a>
 
 <a id="-읽고-활용하는-순서"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 원고 읽기
 
@@ -557,8 +524,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
 **원고는 객체 탐지와 언어 모델을 연결하는 시스템을 설명합니다.**
@@ -570,8 +535,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="limits"></a>
 
 <a id="️-알려진-제약과-확인-지점"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 확인 사항
 
@@ -585,11 +548,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-이전-단계와의-변화"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 직전 단계와 비교
 
-**4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.**
+4차 연구 본문을 유지하며 소속·IITP·저자 영문 표기·서지와 소개 문구를 정리했습니다.
 
 원고의 날짜 표기와 공식 게재 URL 확인은 별도로 읽습니다.
 
@@ -605,7 +566,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-23-row-1"></a> `논문/5차/원문_논문.pdf` | .pdf | 466330 | `ae4c9ec2feb7daaef6f1a52ff85dc37432c7f6eafe153a338876c743a2e4a4de` |
 | <a id="layout18-table-23-row-2"></a> [게재 논문 읽기](https://doi.org/10.14801/jkiit.2026.24.10.77) | .hwp | 872960 | `32ed87bde6355bae939df74394be3ededb110472fa97e72f7898d81736293803` |
 
-
 </details>
 
 ---
@@ -613,4 +573,3 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EB%85%BC%EB%AC%B8) · [4차](paper-4.md)
 
 </details>
-

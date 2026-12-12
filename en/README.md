@@ -1,20 +1,16 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="art-therapy-dialogue-project"></a>
-<h1 align="center" id="project-title">Art Therapy Dialogue Project</h1>
-<p align="center">Turn detected objects into dialogue prompts and evaluate responses.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Art-Therapy-Dialogue-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Art Therapy Dialogue Project</h1>
+<p>Turn detected objects into dialogue prompts and evaluate responses.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Art-Therapy-Dialogue-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="그림-객체-탐지와-미술치료-대화-프로토타입"></a>
 <a name="yolo-탐지-요약--gpt-4o-mini-대화--pdf-리포트"></a>
 
 <a id="️-art-therapy-dialogue-project"></a>
-
-
-
 
 A prototype that builds conversations from drawing-detection summaries and visualizes evaluation results.
 
@@ -32,7 +28,7 @@ A prototype that builds conversations from drawing-detection summaries and visua
 
 Read the complete 8-page published version through the [official DOI page](https://doi.org/10.14801/jkiit.2026.24.10.77).
 
-**The HWP is the earlier submission manuscript.**
+The HWP is the earlier submission manuscript.
 
 The published PDF is not attached to this repository.
 
@@ -50,8 +46,6 @@ Field: Computer vision and NLP › Connecting detection with language models ›
 [Core components](#input-processing-output)
 
 <a id="-연구-핵심"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research overview
 
@@ -74,7 +68,6 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 </div>
 
-
 **Original research diagram** — System architecture connecting drawing input, object detection, conversation, and PDF reports.
 
 [Open the source](https://doi.org/10.14801/jkiit.2026.24.10.77)
@@ -82,8 +75,6 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -98,8 +89,6 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -109,8 +98,6 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 [Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## All revisions
 
@@ -123,16 +110,13 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 | [Revision 5 · Final revised manuscript (Korean source)](../docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>An 8-page final revision retaining the research text on drawing psychological analysis using object detection and generative language models while revising affiliations, bibliographic details, and author biographies. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-5.diff) |
 | **[Drawing materials · Base app (Korean source)](../docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>A notebook app connecting drawing upload → YOLO detection presence → counseling-style message → PDF in Gradio.<br>The text-question button handles a separate request. | [Folder](../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[Full comparison](../docs/revision-diffs/app.diff) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research method
 
-**The app connects drawing input, a detection-presence summary, and conversational messages, then generates a PDF report.**
+The app connects drawing input, a detection-presence summary, and conversational messages, then generates a PDF report.
 
 The evaluation notebook calculates values and distributions for emotional appropriateness, language naturalness, and empathy.
 
@@ -156,8 +140,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Repository structure
 
@@ -183,7 +165,7 @@ flowchart LR
 
 ### Final paper
 
-**The current published version is linked through its official DOI page; the earlier HWP is preserved as a submission manuscript.**
+The current published version is linked through its official DOI page; the earlier HWP is preserved as a submission manuscript.
 
 Changes between earlier manuscripts remain in revision descriptions and comparison history.
 
@@ -220,7 +202,6 @@ Manuscript statements are distinct from verification through an official publica
 | <a id="layout18-table-6-row-3"></a> Reported metrics | box loss 0.38, classification loss 0.28, distribution focal loss 0.81, mAP50 0.92, mAP50-95 0.78 |
 | <a id="layout18-table-6-row-4"></a> Evaluation scope | Fit to training materials; independent validation on actual user drawings and clinical effects remains future work |
 
-
 The linked Python repository's `train_yolo_dataset.py` is configured for 30 stages and does not pass its calculated `resume_flag` to training. Its stage count and resumption connection therefore differ from the manuscript's 100-stage cumulative training description.
 
 The actual app sends a text summary of detection success/failure and time to the language model.
@@ -232,8 +213,6 @@ The 32-score arrays in `그림 5.ipynb` are code inputs not linked to original r
 <a name="implementation"></a>
 
 <a id="-주요-기술"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main technologies
 
@@ -248,8 +227,6 @@ The evaluation notebook uses NumPy and Matplotlib and calculates sample standard
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Quick start
 
@@ -275,8 +252,6 @@ API use follows the executor's service configuration and usage terms.
 
 <a id="-데이터-구성과-평가-항목"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Data and evaluation items
 
 | Array | Evaluation item and code data |
@@ -292,8 +267,6 @@ The notebook does not load individual original-response files; evaluating treatm
 <a name="troubleshooting"></a>
 
 <a id="️-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Troubleshooting
 
@@ -311,11 +284,9 @@ Explore the conversational prototype alongside its evaluation materials.
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**These are the current originals and their comparison with the previous public version.**
+These are the current originals and their comparison with the previous public version.
 
 Earlier manuscripts, presentations, and code can be found in the all-revisions table.
 
@@ -328,8 +299,6 @@ Earlier manuscripts, presentations, and code can be found in the all-revisions t
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -470,7 +439,6 @@ It also clarifies detection-metric interpretation and implementation paths in th
 | <a id="layout18-table-19-row-3"></a> Box plots | Show medians, quartiles, and outliers for all three items on the same axes. |
 | <a id="layout18-table-19-row-4"></a> Figure saving | Nanum Gothic Bold axes, 600dpi PNG, and Colab download. |
 
-
 | Input or execution condition (Setting) | Description |
 | :---: | :--- |
 | **Environment** | NumPy, Matplotlib, and Colab files |
@@ -489,7 +457,6 @@ The code arrays are not verified respondent-level original responses or clinical
 | <a id="layout18-table-21-row-1"></a> Original-response correspondence | Arrays are authored directly in code; individual original-data files are not read. |
 | <a id="layout18-table-21-row-2"></a> Execution environment | apt and google.colab file downloads are Colab-specific.<br>Set fonts and save paths for local execution. |
 | <a id="layout18-table-21-row-3"></a> Evaluation meaning | Box plots show qualitative-score distributions, not independent clinical-trial results. |
-
 
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-4.md) · [Full comparison for this stage](../docs/revision-diffs/paper-4.diff)
 
@@ -511,7 +478,6 @@ An 8-page final revision retaining the research text on drawing psychological an
 | <a id="layout18-table-22-row-3"></a> Final revision | Record receipt 2026-09-03·revision 09-23·acceptance 09-26, volume 24·issue 10·2026-10-31, and revise affiliation/biography wording. |
 | <a id="layout18-table-22-row-4"></a> Drawing input | Describe detecting objects and summarizing results as text. |
 | <a id="layout18-table-22-row-5"></a> Conversation generation | Use YOLO summaries as context for GPT-4o-mini requests. |
-
 
 | Input or execution condition (Setting) | Description |
 | :--- | :--- |

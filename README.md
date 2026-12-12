@@ -1,20 +1,16 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="art-therapy-dialogue-project"></a>
-<h1 align="center" id="project-title">Art Therapy Dialogue Project</h1>
-<p align="center">그림에서 찾은 객체를 대화에 반영하고 응답을 평가합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Art Therapy Dialogue Project</h1>
+<p>그림에서 찾은 객체를 대화에 반영하고 응답을 평가합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="그림-객체-탐지와-미술치료-대화-프로토타입"></a>
 <a name="yolo-탐지-요약--gpt-4o-mini-대화--pdf-리포트"></a>
 
 <a id="️-art-therapy-dialogue-project"></a>
-
-
-
 
 그림 탐지 요약으로 대화를 구성하고 평가 결과를 시각화한 프로토타입입니다.
 
@@ -51,8 +47,6 @@
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 객체 탐지·대화 연계 설계와 탐지 지표·사용자 평가를 정리한 8 쪽 원고입니다.
@@ -74,7 +68,6 @@
 
 </div>
 
-
 **연구 원본 그림** — 연구 시스템의 구성도: 그림 입력·객체 탐지·대화·PDF 리포트를 연결한 연구 구조입니다.
 
 [근거 파일 보기](https://doi.org/10.14801/jkiit.2026.24.10.77)
@@ -82,8 +75,6 @@
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -98,8 +89,6 @@
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -109,8 +98,6 @@
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 전체 차수
 
@@ -123,16 +110,13 @@
 | **[5차 · 최종 수정 원고](docs/revisions/paper-5.md)** | <a id="layout18-table-4-row-5-field-1"></a>객체 검출·생성형 언어 모델 기반 그림 심리 분석의 연구 본문을 유지하면서 소속·서지·저자 소개를 정리한 8 쪽 최종 수정 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-5.diff) |
 | **[그림 자료 · 기본 앱](docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>그림 업로드 →YOLO 탐지 여부 →상담형 메시지 →PDF를 Gradio 화면에서 연결하는 노트북 앱입니다.<br>텍스트 질문 버튼은 별도 요청을 처리합니다. | [폴더](%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[전체 비교](docs/revision-diffs/app.diff) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 방법
 
-**앱은 그림 입력, 탐지 여부 요약, 대화형 메시지를 연결하고 PDF 리포트를 생성합니다.**
+앱은 그림 입력, 탐지 여부 요약, 대화형 메시지를 연결하고 PDF 리포트를 생성합니다.
 
 평가 노트북은 정서 적절성·언어 자연스러움·공감 항목의 값과 분포를 계산합니다.
 
@@ -156,8 +140,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 저장소 구성
 
@@ -183,7 +165,7 @@ flowchart LR
 
 ### 최종 논문
 
-**현재 게재본은 공식 DOI 페이지로 안내하고, 기존 HWP는 투고 원고로 보존합니다.**
+현재 게재본은 공식 DOI 페이지로 안내하고, 기존 HWP는 투고 원고로 보존합니다.
 
 이전 원고의 변화는 차수별 설명과 비교 이력에서 확인할 수 있습니다.
 
@@ -214,7 +196,6 @@ flowchart LR
 | <a id="layout18-table-6-row-3"></a> 보고 지표 | box loss 0.38, classification loss 0.28, distribution focal loss 0.81, mAP50 0.92, mAP50-95 0.78 |
 | <a id="layout18-table-6-row-4"></a> 평가 범위 | 학습 자료에 대한 적합도이며 실제 사용자 그림·임상 효과의 독립 검증은 후속 과제 |
 
-
 연결된 Python 저장소의 `train_yolo_dataset.py`는 30 단계로 설정되어 있고, 계산한 `resume_flag`를 학습 호출에 전달하지 않습니다. 원고의 100 단계 누적 학습과는 학습 단계와 재개 연결이 다릅니다.
 
 실제 앱의 언어 모델 입력은 탐지 성공·실패와 시각을 요약한 텍스트입니다. 객체의 상세 좌표·공간 관계나 원본 그림 바이트를 보내는 멀티모달 분석으로 설명하지 않습니다.
@@ -224,8 +205,6 @@ flowchart LR
 <a name="implementation"></a>
 
 <a id="-주요-기술"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 기술
 
@@ -238,8 +217,6 @@ flowchart LR
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -263,8 +240,6 @@ python -m jupyter lab
 
 <a id="-데이터-구성과-평가-항목"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 데이터 구성과 평가 항목
 
 | 배열 | 평가 항목·코드의 데이터 구성 |
@@ -278,8 +253,6 @@ python -m jupyter lab
 <a name="troubleshooting"></a>
 
 <a id="️-문제-해결"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 문제 해결
 
@@ -297,8 +270,6 @@ python -m jupyter lab
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 최신 문서와 변경 이력
 
 **현재 제공하는 원문과 직전 공개본의 비교입니다.**
@@ -314,8 +285,6 @@ python -m jupyter lab
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -450,7 +419,6 @@ python -m jupyter lab
 | <a id="layout18-table-19-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-19-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 | 입력·실행 조건 (Setting) | 내용 |
 | :---: | :--- |
 | **환경** | NumPy·Matplotlib와 Colab의 files |
@@ -467,7 +435,6 @@ python -m jupyter lab
 | <a id="layout18-table-21-row-1"></a> 원응답 대응 | 코드에 직접 작성한 배열이며 응답자별 원자료 파일을 읽지 않습니다. |
 | <a id="layout18-table-21-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-21-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
-
 
 [파일 구성·핵심 정의·사용 순서](docs/revisions/paper-4.md) · [이 단계 전체 비교](docs/revision-diffs/paper-4.diff)
 
@@ -489,7 +456,6 @@ python -m jupyter lab
 | <a id="layout18-table-22-row-3"></a> 최종 수정 | 접수 2026-09-03·수정 09-23·채택 09-26, 권 24·호 10·2026-10-31 표기와 소속·소개 문구를 정리합니다. |
 | <a id="layout18-table-22-row-4"></a> 그림 입력 | 그림 객체를 탐지하고 결과를 텍스트로 요약하는 경로를 설명합니다. |
 | <a id="layout18-table-22-row-5"></a> 대화 생성 | YOLO 요약을 GPT-4o-mini 요청의 문맥으로 이용합니다. |
-
 
 | 입력·실행 조건 (Setting) | 내용 |
 | :---: | :--- |

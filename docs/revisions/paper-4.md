@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="paper-4.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-4.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="paper-4.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-4.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-4차--평가-점수와-그림-5-시각화"></a>
@@ -33,8 +32,6 @@
 
 <a id="reading-level-1"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 1 - Beginner
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
@@ -60,14 +57,13 @@
 | <a id="layout18-table-1-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-1-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 그림을 올려 객체가 탐지됐는지 확인하고, 그 요약을 바탕으로 공감형 메시지와 PDF 보고서를 만드는 연구입니다. 여기서 PDF 보고서는 앱의 출력이며 논문 파일과 다릅니다.
 
 현재 게재 논문은 공식 DOI로 읽고 GitHub에 게재 PDF를 다시 올리지 않습니다.
 
 ### LEVEL 1 · 달라진 내용과 차수 관계
 
-**3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.**
+3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.
 
 앱의 기능 확장이나 새 학습 단계와 구분합니다.
 
@@ -121,11 +117,9 @@
 | <a id="layout18-table-4-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-4-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-
 문장이 친절해도 진단이나 치료 효과가 확인된 것은 아닙니다. 실제 사용자 원그림과 의료 원데이터는 공개하지 않습니다. 점수 그림·탐지 지표·임상 효과를 구분합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -133,8 +127,6 @@
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -161,14 +153,13 @@
 | <a id="layout18-table-5-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-5-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 YOLO 객체 탐지와 GPT-4o-mini의 텍스트 생성을 Gradio 화면·보고서에 연결합니다. 논문 설계와 공개 앱의 실제 두 호출, 점수 시각화 노트북은 구분해야 합니다.
 
 객체 요약이 언어 모델에 전달되는 범위를 먼저 읽습니다.
 
 ### LEVEL 2 · 달라진 내용과 차수 관계
 
-**3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.**
+3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.
 
 앱의 기능 확장이나 새 학습 단계와 구분합니다.
 
@@ -226,11 +217,9 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 | <a id="layout18-table-8-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-8-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-
 언어 모델의 입력 정보가 제한적이고 이전 대화가 자동으로 이어지지 않습니다. 탐지 지표는 같은 학습 자료 기준이며 점수 배열은 원응답과 연결되지 않습니다. 별도 실증이 필요한 상태를 유지합니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -238,8 +227,6 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -266,12 +253,11 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 | <a id="layout18-table-9-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-9-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 게재본·기존 투고 원고·앱·평가 노트북을 대응해 읽는 자료입니다. 논문 보고값과 실제 구현 입력·출력의 범위를 확인합니다. 현재 게재본의 공식 링크와 과거 원고 개정 이력은 다른 자료입니다.
 
 ### LEVEL 3 · 달라진 내용과 차수 관계
 
-**3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.**
+3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.
 
 앱의 기능 확장이나 새 학습 단계와 구분합니다.
 
@@ -329,11 +315,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-12-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-12-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-
 독립 그림 검증·원응답 대응·임상 평가가 없는 점을 결과 옆에서 확인합니다. 현재 공식 게재본과 과거 투고 원고를 구분하고 없는 외부 평가 성능을 채워 넣지 않습니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -341,8 +325,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -369,12 +351,11 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-13-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-13-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 시각 모델과 언어 모델을 탐지 요약 인터페이스로 연결한 설계입니다. 원고의 상담 입력 결합과 공개 앱의 독립 그림·질문 호출은 차이가 있습니다. 통합 보고서가 생긴다는 사실과 임상적 타당성은 별도 문제입니다.
 
 ### LEVEL 4 · 달라진 내용과 차수 관계
 
-**3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.**
+3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.
 
 앱의 기능 확장이나 새 학습 단계와 구분합니다.
 
@@ -430,11 +411,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-16-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-16-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-
 정보 요약 손실·자료 재사용·점수 출처·동시 저장·API 오류가 설계와 평가의 제약입니다. 독립 사용자·임상 검증 없이 치료 효능을 추정하지 않습니다. 출판 여부와 이런 방법론적 제한은 별개입니다.
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
-
 
 </details>
 
@@ -442,8 +421,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -464,19 +441,15 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
-**이 노트북의 입력은 응답자 원 자료 파일이 아니라 코드에 작성한 항목별 점수 분포입니다.**
+이 노트북의 입력은 응답자 원 자료 파일이 아니라 코드에 작성한 항목별 점수 분포입니다.
 
 이 분포로 평균·중앙값·표본 표준 편차·사분위수를 계산하고 그림 5용 박스 플롯을 저장합니다.
 
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -487,12 +460,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-17-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
 | <a id="layout18-table-17-row-4"></a> 그림 저장 | 나눔고딕 Bold 축과 600dpi PNG·Colab 다운로드를 구성합니다. |
 
-
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -506,8 +476,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-파일과-핵심-처리"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
@@ -518,8 +486,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -534,8 +500,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-준비와-사용-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행 순서
 
 1.
@@ -549,8 +513,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
 **이 배열의 평균은 반올림하면 약 4.6·4.8·4.5입니다.**
@@ -563,8 +525,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -573,16 +533,13 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-21-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-21-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 직전 단계와 비교
 
-**3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.**
+3차의 시스템 설명을 바탕으로 탐지 지표 해석을 구체화하고 평가 점수의 통계·그림 5를 구성했습니다.
 
 앱의 기능 확장이나 새 학습 단계와 구분합니다.
 
@@ -611,7 +568,6 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | <a id="layout18-table-22-row-14"></a> [게재 논문 읽기](https://doi.org/10.14801/jkiit.2026.24.10.77) | .hwp | 61440 | `23b7f44d99d670bfc9661695ab14ff7923c1d76e905793dc4fdd091b2a753a24` |
 | <a id="layout18-table-22-row-15"></a> [자료/4차/그림 5_원본.ipynb](../../%EC%9E%90%EB%A3%8C/4%EC%B0%A8/%EA%B7%B8%EB%A6%BC%205_%EC%9B%90%EB%B3%B8.ipynb) | .ipynb | 65399 | `a013c39c65262fb9666ea2124e37528110a7f124ea92eae61af1df96f9a14723` |
 
-
 </details>
 
 ---
@@ -619,4 +575,3 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../4%EC%B0%A8) · [3차 원고](paper-3.md) · [5차 · 최종 수정 원고](paper-5.md)
 
 </details>
-
