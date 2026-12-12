@@ -10,15 +10,15 @@
 
 <!-- reading-levels17:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 
@@ -41,19 +41,25 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 이 자료를 읽는 순서
 
-1. 노트북을 열고 점수 배열과 항목 이름을 먼저 확인합니다.
+1.
+
+노트북을 열고 점수 배열과 항목 이름을 먼저 확인합니다.
 2. Colab용 apt 설치·다운로드 셀과 로컬 환경에서 사용할 셀을 구분합니다.
 3. 통계 출력에서 참가자 수 32와 평균·중앙값·표준 편차를 확인합니다.
 4. 박스플롯의 중앙값·사분위수·이상값을 보고 축·라벨·저장 해상도를 확인합니다.
 
 <a id="-연결된-내용"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연결된 내용
 
 | 구성 | 읽을 내용 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-1-row-1"></a> 점수 배열 | 정서적 적절성 3점 2·4점 10·5점 20명, 언어 자연스러움 3점 1·4점 5·5점 26명, 공감 3점 2·4점 12·5점 18명으로 구성합니다. |
 | <a id="layout18-table-1-row-2"></a> 기술 통계 | 평균·중앙값·ddof =1 표준 편차·25/75백분위수를 출력합니다. |
 | <a id="layout18-table-1-row-3"></a> 박스플롯 | 세 평가 항목의 중앙값·사분위수·이상값을 같은 축에서 표시합니다. |
@@ -62,8 +68,12 @@
 
 <a id="-해석-범위"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 해석 범위
 
-이 배열의 평균은 반올림하면 약 4.6·4.8·4.5입니다. 그림의 점수 분포와 통계는 코드에 입력한 배열에서 나옵니다.
+**이 배열의 평균은 반올림하면 약 4.6·4.8·4.5입니다.**
+
+그림의 점수 분포와 통계는 코드에 입력한 배열에서 나옵니다.
 
 [전체 설명으로 이동](../revisions/paper-4.md)

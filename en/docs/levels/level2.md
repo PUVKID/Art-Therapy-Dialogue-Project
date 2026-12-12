@@ -6,6 +6,11 @@
 
 # Art Therapy Dialogue · Level 2 — Explorer
 
-Detected objects supply context for the language model. The response should stay grounded in what the drawing shows.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Detected objects supply context for the language model.**
+
+The response should stay grounded in what the drawing shows.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

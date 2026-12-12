@@ -10,15 +10,15 @@
 
 <!-- reading-levels17:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 
@@ -39,28 +39,38 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 이 자료를 읽는 순서
 
-1. 노트북 설정셀에서 모델·작업·폰트 경로를 본인 환경에 맞춥니다.
+1.
+
+노트북 설정셀에서 모델·작업·폰트 경로를 본인 환경에 맞춥니다.
 2. 입력 폴더와 모델 가중치를 준비한 뒤 초기화셀을 확인합니다.
 3. Gradio 화면에서 그림을 올려 분석 버튼을 누르고 메시지와 PDF를 확인합니다.
 4. 오른쪽 질문은 독립 요청으로 사용하고 필요한 결과는 다음 실행 전에 별도로 보관합니다.
 
 <a id="-연결된-내용"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연결된 내용
 
 | 구성 | 읽을 내용 |
-| --- | --- |
-| 그림 분석 | analyze_and_suggest가 RGB를 BGR로 바꾸어 저장하고 YOLO를 호출합니다. |
-| 탐지 조건 | conf0.05·imgsz640으로 검출한 상자의 존재를 요약합니다. |
-| 별도 질문 | ask_gpt는 질문 한 건만 보내며 이전 그림·대화 이력을 자동 결합하지 않습니다. |
-| PDF | build_pdf가 분석 요약·생성 메시지·입력 그림을 A4에 저장합니다. |
+| :---: | :--- |
+| **그림 분석** | analyze_and_suggest가 RGB를 BGR로 바꾸어 저장하고 YOLO를 호출합니다. |
+| **탐지 조건** | conf0.05·imgsz640으로 검출한 상자의 존재를 요약합니다. |
+| **별도 질문** | ask_gpt는 질문 한 건만 보내며 이전 그림·대화 이력을 자동 결합하지 않습니다. |
+| **PDF** | build_pdf가 분석 요약·생성 메시지·입력 그림을 A4에 저장합니다. |
 
 <a id="-해석-범위"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 해석 범위
 
-화면의 탐지 성공은 검출 상자가 한 개 이상 있다는 뜻입니다. 그림 전체에 대한 이해나 심리 진단 정확도를 의미하지 않습니다.
+**화면의 탐지 성공은 검출 상자가 한 개 이상 있다는 뜻입니다.**
+
+그림 전체에 대한 이해나 심리 진단 정확도를 의미하지 않습니다.
 
 [전체 설명으로 이동](../revisions/app.md)
