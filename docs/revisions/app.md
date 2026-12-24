@@ -1,7 +1,12 @@
-<!-- ky-reader:start -->
-<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="app.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fapp.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
-<!-- ky-reader:end -->
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Art-Therapy-Dialogue-Project&view=doc&file=docs%2Frevisions%2Fapp.md)
+
+**읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
+
+[한국어](app.md) · [English overview](../../en/README.md)
+
+<!-- portfolio-doc-nav:end -->
 
 <a id="-그림-자료--대화와-pdf를-연결하는-기본-앱"></a>
 
@@ -32,7 +37,9 @@
 
 <a id="reading-level-1"></a>
 
-## LEVEL 1 - Beginner
+<a id="level-1---beginner"></a>
+
+## 레벨 1 · 입문
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
 
@@ -128,7 +135,9 @@
 
 <a id="reading-level-2"></a>
 
-## LEVEL 2 - Explorer
+<a id="level-2---explorer"></a>
+
+## 레벨 2 · 초급
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md)
 
@@ -228,7 +237,9 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 
 <a id="reading-level-3"></a>
 
-## LEVEL 3 - Practitioner
+<a id="level-3---practitioner"></a>
+
+## 레벨 3 · 중급
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md)
 
@@ -326,7 +337,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="reading-level-4"></a>
 
-## LEVEL 4 - Advanced
+<a id="level-4---advanced"></a>
+
+## 레벨 4 · 고급
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md)
 
@@ -422,7 +435,9 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 <a id="reading-level-5"></a>
 
-## LEVEL 5 - Expert
+<a id="level-5---expert"></a>
+
+## 레벨 5 · 전문가
 
 [전문가 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)
 
