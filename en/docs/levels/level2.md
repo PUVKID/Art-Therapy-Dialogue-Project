@@ -8,6 +8,17 @@
 
 # Art Therapy Dialogue · Level 2 — Explorer
 
+## Trace the two app requests
+
+| Part | What it uses |
+| --- | --- |
+| Drawing analysis | A detector summary is passed into a language-model request. |
+| Separate text question | The text button makes its own request independently of drawing analysis. |
+| Export | The report includes the input drawing, summary and generated message. |
+| Evaluation plots | Revision 4 visualizes supplied score arrays in a separate notebook. |
+
+Read the dialogue design in the article separately from the two request paths in the app. The visualization notebook does not make or measure a new dialogue.
+
 Detected objects supply context for the language model.
 
 The response should stay grounded in what the drawing shows.

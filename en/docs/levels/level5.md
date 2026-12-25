@@ -8,6 +8,17 @@
 
 # Art Therapy Dialogue · Level 5 — Expert
 
+## Interpret the evidence with its source
+
+| Record | What it can show |
+| --- | --- |
+| Detection fit | Approximate mAP50 of 0.92 and mAP50–95 of 0.78 using the training materials for validation. |
+| Simulation description | The manuscript describes a 32-person simulation; read its protocol separately from the score arrays. |
+| Score arrays and plots | Reproducible descriptive statistics for the supplied values, without independent participant provenance. |
+| Prototype | The app's actual requests and output, without clinical efficacy validation. |
+
+Independent evaluation on new materials and clinical evaluation remain outside the demonstrated scope.
+
 Separate visual recognition errors from unsupported interpretation.
 
 Dialogue quality alone cannot establish clinical effectiveness.

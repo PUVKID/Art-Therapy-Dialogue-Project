@@ -8,6 +8,12 @@
 
 # Art Therapy Dialogue · Level 4 — Advanced
 
+## Separate detector fit, app output and editorial history
+
+The reported detection fit uses the same materials for training and validation. Consequently, those scores do not demonstrate generalization to unseen drawings. A generated answer and exported PDF show a different part of the system than detector fit.
+
+Revision 5 records editorial and publication updates. Use the official journal link from that revision for the published edition and keep the earlier submission figures, file hashes and page counts tied to their original revision.
+
 Compare responses with and without detection context while keeping the question fixed.
 
 <div align="center">

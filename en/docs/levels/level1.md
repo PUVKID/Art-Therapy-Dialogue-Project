@@ -8,6 +8,12 @@
 
 # Art Therapy Dialogue · Level 1 — Beginner
 
+## Read the prototype and the study separately
+
+A drawing can be used as input to the prototype. It runs a detector, summarizes the observation and generates a response. A PDF records the drawing and response. The journal article describes the design and its evaluation context, while the public notebook shows the application workflow.
+
+The generated response is a research prototype output. It is not evidence of a diagnosis or effectiveness in therapy.
+
 The system uses visible details in a drawing to ask a follow-up question.
 
 <div align="center">

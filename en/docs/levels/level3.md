@@ -8,6 +8,12 @@
 
 # Art Therapy Dialogue · Level 3 — Practitioner
 
+## Recheck the visualization without changing the evidence
+
+Revision 4 supplies three arrays of 32 scores. The rounded means in the notebook are 4.6 for emotional appropriateness, 4.8 for language naturalness, and 4.5 for empathy. When following a point in a plot, check the category label and the matching array.
+
+Recomputing a box plot checks arithmetic and visualization. The supplied arrays do not by themselves verify participant provenance or clinical outcomes. To inspect the separate app, start from the base notebook and check model, font, input, and output settings.
+
 Compare the drawing, the extracted objects and the final response.
 
 Flag any object introduced only by the generated text.
