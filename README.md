@@ -34,7 +34,7 @@
 | **[LEVEL 4 - Advanced](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 코드 구조·설정·설계 선택과 제약 검토 |
 | **[LEVEL 5 - Expert](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 논문·프로토콜·분모·누수·미검증 범위 대조 |
 
-**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77 –84 쪽, 2026-10-31에 게재되었습니다.
+**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77–84쪽, 2026-10-31에 게재되었습니다.
 
 전체 8쪽 게재본은 [공식 DOI 페이지](https://doi.org/10.14801/jkiit.2026.24.10.77)에서 읽을 수 있습니다.
 
@@ -59,9 +59,9 @@
 
 ## 연구 요약
 
-객체 탐지·대화 연계 설계와 탐지 지표·사용자 평가를 정리한 8 쪽 원고입니다.
+객체 탐지·대화 연계 설계와 탐지 지표·사용자 평가를 정리한 8쪽 원고입니다.
 
-학습·검증에 같은 자료를 사용했으며 mAP50 약 0.92와 mAP50-95 약 0.78을 기록했습니다. 앱의 그림 분석과 텍스트 질문은 별도 호출로 구성했습니다.
+학습·검증에 같은 자료를 사용했으며 mAP50 약 0.92와 mAP50-95 약 0.78을 기록했습니다. 32명 시뮬레이션과 점수 배열은 이전 차수 기록에서 구분해 확인할 수 있습니다. 앱의 그림 분석과 텍스트 질문은 별도 호출로 구성했습니다.
 
 독립 자료와 임상 환경의 평가는 후속 과제입니다.
 
@@ -113,12 +113,12 @@
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :--- | :--- | :---: |
-| **[1차 원고](docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>우울증 환자 대상 미술 치료라는 초기 연구 질문에서 그림 입력·객체 탐지·언어 모델·PDF의 네 모듈을 연결한 4 쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-1.diff) |
-| **[2차 원고](docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>1차의 시스템 구조를 유지하면서 초록·기여·각 모듈 설명을 다듬고 평가 항목과 결과 표를 구체화한 4 쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/2%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-2.diff) |
-| **[3차 원고](docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>제목을 객체 검출·생성형 언어 모델 기반 그림 심리 분석 시스템으로 바꾸고 데이터·대화·보고서 구조를 확장한 6 쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/3%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-3.diff) |
-| **[4차](docs/revisions/paper-4.md)** | <a id="layout18-table-4-row-4-field-1"></a>정서적 적절성·언어 자연스러움·공감의 32개 점수 배열을 기술 통계와 박스 플롯으로 정리한 평가 시각화 단계입니다. 8 쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다. | [폴더](4%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-4.diff) |
-| **[5차 · 최종 수정 원고](docs/revisions/paper-5.md)** | <a id="layout18-table-4-row-5-field-1"></a>객체 검출·생성형 언어 모델 기반 그림 심리 분석의 연구 본문을 유지하면서 소속·서지·저자 소개를 정리한 8 쪽 최종 수정 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-5.diff) |
-| **[그림 자료 · 기본 앱](docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>그림 업로드 →YOLO 탐지 여부 →상담형 메시지 →PDF를 Gradio 화면에서 연결하는 노트북 앱입니다.<br>텍스트 질문 버튼은 별도 요청을 처리합니다. | [폴더](%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[전체 비교](docs/revision-diffs/app.diff) |
+| **[1차 원고](docs/revisions/paper-1.md) · [English](en/docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>우울증 환자 대상 미술 치료라는 초기 연구 질문에서 그림 입력·객체 탐지·언어 모델·PDF의 네 모듈을 연결한 4쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-1.diff) |
+| **[2차 원고](docs/revisions/paper-2.md) · [English](en/docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>1차의 시스템 구조를 유지하면서 초록·기여·각 모듈 설명을 다듬고 평가 항목과 결과 표를 구체화한 4쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/2%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-2.diff) |
+| **[3차 원고](docs/revisions/paper-3.md) · [English](en/docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>제목을 객체 검출·생성형 언어 모델 기반 그림 심리 분석 시스템으로 바꾸고 데이터·대화·보고서 구조를 확장한 6쪽 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/3%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-3.diff) |
+| **[4차](docs/revisions/paper-4.md) · [English](en/docs/revisions/paper-4.md)** | <a id="layout18-table-4-row-4-field-1"></a>정서적 적절성·언어 자연스러움·공감의 32개 점수 배열을 기술 통계와 박스 플롯으로 정리한 평가 시각화 단계입니다. 8쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다. | [폴더](4%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/paper-4.diff) |
+| **[5차 · 최종 수정 원고](docs/revisions/paper-5.md) · [English](en/docs/revisions/paper-5.md)** | <a id="layout18-table-4-row-5-field-1"></a>객체 검출·생성형 언어 모델 기반 그림 심리 분석의 연구 본문을 유지하면서 소속·서지·저자 소개를 정리한 8쪽 최종 수정 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-5.diff) |
+| **[그림 자료 · 기본 앱](docs/revisions/app.md) · [English](en/docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>그림 업로드 → YOLO 탐지 여부 → 상담형 메시지 → PDF를 Gradio 화면에서 연결하는 노트북 앱입니다.<br>텍스트 질문 버튼은 별도 요청을 처리합니다. | [폴더](%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[전체 비교](docs/revision-diffs/app.diff) |
 
 <a name="introduction"></a>
 
@@ -189,11 +189,11 @@ flowchart LR
 
 [Python 구현 저장소](https://github.com/PUVKID/Drawing-Analysis-Project)에는 그림 생성·학습·미세조정·API 진입점을 보관합니다. 이 저장소는 최종 원고와 대화 앱·점수 시각화 노트북을 함께 읽는 구성입니다.
 
-**최종 8 쪽 원고는 YOLO 객체 탐지와 대화·리포트의 연결을 설명합니다.**
+**최종 8쪽 원고는 YOLO 객체 탐지와 대화·리포트의 연결을 설명합니다.**
 
 학습·검증을 같은 자료로 수행한 적합도 지표(mAP50 약 0.92·mAP50-95 약 0.78)를 제시합니다. 독립된 사용자 그림과 임상 효과에 대한 평가는 후속 과제입니다.
 
-이전 4 쪽 원고는 정성 평가를, 최종 원고는 모델·프롬프트 구성을 구체적으로 설명합니다.
+이전 4쪽 원고는 정성 평가를, 최종 원고는 모델·프롬프트 구성을 구체적으로 설명합니다.
 
 원고 제목은 <strong>「객체 검출과 생성형 언어모델을 결합한 상호작용 기반 그림 심리분석 시스템의 설계 및 구현」</strong>이며 저자는 곽윤석·김남기입니다.
 
@@ -307,7 +307,7 @@ python -m jupyter lab
 
 <a id="1차-원고그림-탐지와-상담형-대화의-설계"></a>
 
-우울증 환자 대상 미술 치료라는 초기 연구 질문에서 그림 입력·객체 탐지·언어 모델·PDF의 네 모듈을 연결한 4 쪽 원고 단계입니다.
+우울증 환자 대상 미술 치료라는 초기 연구 질문에서 그림 입력·객체 탐지·언어 모델·PDF의 네 모듈을 연결한 4쪽 원고 단계입니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -333,7 +333,7 @@ python -m jupyter lab
 | **구현과 원고** | 공개 앱의 그림 분석과 텍스트 질문은 별도 호출이며 원고의 통합 대화 설계와 구분합니다. |
 | **효과 평가** | 점수·시뮬레이션 평가를 실제 임상 치료 효과로 확대하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-1.md) · [이 단계 전체 비교](docs/revision-diffs/paper-1.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-1.md) · [English](en/docs/revisions/paper-1.md) · [이 단계 전체 비교](docs/revision-diffs/paper-1.diff)
 
 <a id="️-2차-원고--대화-평가-항목과-결과표-정리"></a>
 
@@ -344,7 +344,7 @@ python -m jupyter lab
 
 <a id="2차-원고대화-평가-항목과-결과-표-정리"></a>
 
-1차의 시스템 구조를 유지하면서 초록·기여·각 모듈 설명을 다듬고 평가 항목과 결과 표를 구체화한 4 쪽 원고 단계입니다.
+1차의 시스템 구조를 유지하면서 초록·기여·각 모듈 설명을 다듬고 평가 항목과 결과 표를 구체화한 4쪽 원고 단계입니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -370,7 +370,7 @@ python -m jupyter lab
 | **구현과 원고** | 공개 앱의 그림 분석과 텍스트 질문은 별도 호출이며 원고의 통합 대화 설계와 구분합니다. |
 | **효과 평가** | 점수·시뮬레이션 평가를 실제 임상 치료 효과로 확대하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-2.md) · [이 단계 전체 비교](docs/revision-diffs/paper-2.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-2.md) · [English](en/docs/revisions/paper-2.md) · [이 단계 전체 비교](docs/revision-diffs/paper-2.diff)
 
 <a id="️-3차-원고--객체-검출-기반-그림-심리분석-시스템"></a>
 
@@ -381,7 +381,7 @@ python -m jupyter lab
 
 <a id="3차-원고객체-검출-기반-그림-심리-분석-시스템"></a>
 
-제목을 객체 검출·생성형 언어 모델 기반 그림 심리 분석 시스템으로 바꾸고 데이터·대화·보고서 구조를 확장한 6 쪽 원고 단계입니다.
+제목을 객체 검출·생성형 언어 모델 기반 그림 심리 분석 시스템으로 바꾸고 데이터·대화·보고서 구조를 확장한 6쪽 원고 단계입니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -407,7 +407,7 @@ python -m jupyter lab
 | **구현과 원고** | 공개 앱의 그림 분석과 텍스트 질문은 별도 호출이며 원고의 통합 대화 설계와 구분합니다. |
 | **효과 평가** | 점수·시뮬레이션 평가를 실제 임상 치료 효과로 확대하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-3.md) · [이 단계 전체 비교](docs/revision-diffs/paper-3.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-3.md) · [English](en/docs/revisions/paper-3.md) · [이 단계 전체 비교](docs/revision-diffs/paper-3.diff)
 
 <a id="-4차--평가-점수와-그림-5-시각화"></a>
 
@@ -420,7 +420,7 @@ python -m jupyter lab
 
 정서적 적절성·언어 자연스러움·공감의 32개 점수 배열을 기술 통계와 박스 플롯으로 정리한 평가 시각화 단계입니다.
 
-8 쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다.
+8쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -446,7 +446,7 @@ python -m jupyter lab
 | <a id="layout18-table-21-row-2"></a> 실행 환경 | apt·google.colab 파일 다운로드는 Colab용입니다.<br>로컬에서는 폰트와 저장 경로를 맞춥니다. |
 | <a id="layout18-table-21-row-3"></a> 평가 해석 | 박스플롯은 정성 점수의 분포이며 독립 임상시험 결과가 아닙니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-4.md) · [이 단계 전체 비교](docs/revision-diffs/paper-4.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-4.md) · [English](en/docs/revisions/paper-4.md) · [이 단계 전체 비교](docs/revision-diffs/paper-4.diff)
 
 <a id="️-5차--연구-본문과-서지-표기를-마무리한-최종-원고"></a>
 
@@ -457,7 +457,7 @@ python -m jupyter lab
 
 <a id="5차연구-본문과-서지-표기를-마무리한-최종-원고"></a>
 
-객체 검출·생성형 언어 모델 기반 그림 심리 분석의 연구 본문을 유지하면서 소속·서지·저자 소개를 정리한 8 쪽 최종 수정 원고입니다.
+객체 검출·생성형 언어 모델 기반 그림 심리 분석의 연구 본문을 유지하면서 소속·서지·저자 소개를 정리한 8쪽 최종 수정 원고입니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -483,7 +483,7 @@ python -m jupyter lab
 | **구현과 원고** | 공개 앱의 그림 분석과 텍스트 질문은 별도 호출이며 원고의 통합 대화 설계와 구분합니다. |
 | **효과 평가** | 점수·시뮬레이션 평가를 실제 임상 치료 효과로 확대하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-5.md) · [이 단계 전체 비교](docs/revision-diffs/paper-5.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/paper-5.md) · [English](en/docs/revisions/paper-5.md) · [이 단계 전체 비교](docs/revision-diffs/paper-5.diff)
 
 <a id="-그림-자료--대화와-pdf를-연결하는-기본-앱"></a>
 
@@ -494,7 +494,7 @@ python -m jupyter lab
 
 <a id="그림-자료대화와-pdf를-연결하는-기본-앱"></a>
 
-그림 업로드 →YOLO 탐지 여부 →상담형 메시지 →PDF를 Gradio 화면에서 연결하는 노트북 앱입니다. 텍스트 질문 버튼은 별도 요청을 처리합니다.
+그림 업로드 → YOLO 탐지 여부 → 상담형 메시지 → PDF를 Gradio 화면에서 연결하는 노트북 앱입니다. 텍스트 질문 버튼은 별도 요청을 처리합니다.
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
@@ -520,7 +520,7 @@ python -m jupyter lab
 | **초기화** | API 키·가중치·입력 폴더·폰트가 필요합니다. |
 | **연구범위** | 원고의 통합 상담 설계와 실제 두 호출 구성을 구분하며 치료 효과로 판정하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/app.md) · [이 단계 전체 비교](docs/revision-diffs/app.diff)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/app.md) · [English](en/docs/revisions/app.md) · [이 단계 전체 비교](docs/revision-diffs/app.diff)
 
 [차수별 안내 변경](docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

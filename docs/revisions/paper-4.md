@@ -17,7 +17,7 @@
 | **[LEVEL 4 · Advanced](#user-content-reading-level-4)** | 구현·설계·실패 처리 |
 | **[LEVEL 5 · Expert](#user-content-reading-level-5)** | 근거·프로토콜·한계 검토 |
 
-**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77 –84 쪽, 2026-10-31에 게재되었습니다.
+**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77–84쪽, 2026-10-31에 게재되었습니다.
 
 전체 8쪽 게재본은 [공식 DOI 페이지](https://doi.org/10.14801/jkiit.2026.24.10.77)에서 읽을 수 있습니다.
 
@@ -33,6 +33,8 @@
 <a id="reading-level-1"></a>
 
 ## LEVEL 1 - Beginner
+
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-1)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
 
@@ -129,6 +131,8 @@
 <a id="reading-level-2"></a>
 
 ## LEVEL 2 - Explorer
+
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-2)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md)
 
@@ -230,6 +234,8 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 
 ## LEVEL 3 - Practitioner
 
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-3)
+
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md)
 
 | 항목 | 이 차수의 내용 |
@@ -303,7 +309,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 보관된 점수표의 개별 행과 하단 분포·요약에는 일치하지 않는 부분이 있습니다. 코드 배열을 응답자별로 확인된 원응답이나 임상 효과로 간주하지 않습니다.
 
-게재본 5 쪽 표의 box loss0.38·classification loss0.28·distribution focal loss0.81·mAP50 0.92·mAP50-95 0.78 을 원문 위치와 함께 읽습니다.
+게재본 5쪽 표의 box loss0.38·classification loss0.28·distribution focal loss0.81·mAP50 0.92·mAP50-95 0.78 을 원문 위치와 함께 읽습니다.
 
 그림 5의 평균 약 4.6·4.8·4.5는 코드 배열에서 나오는 값입니다.
 
@@ -327,6 +333,8 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 <a id="reading-level-4"></a>
 
 ## LEVEL 4 - Advanced
+
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-4)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md)
 
@@ -424,6 +432,8 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 ## LEVEL 5 - Expert
 
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-5)
+
 [전문가 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)
 
 **기존 전체 상세** — 다음 본문은 이 차수의 원래 방법·조건·결과·실패·한계와 전체 비교입니다. 위 수준의 설명에 필요한 공통 근거도 모두 여기서 확인할 수 있습니다.
@@ -431,7 +441,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 정서적 적절성·언어 자연스러움·공감의 32개 점수 배열을 기술 통계와 박스 플롯으로 정리한 평가 시각화 단계입니다.
 
-8 쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다.
+8쪽 원고의 탐지 지표 해석과 구현 경로도 구체화합니다.
 
 분야: 연구 결과 시각화 › NumPy 기술통계 › Matplotlib 박스플롯
 

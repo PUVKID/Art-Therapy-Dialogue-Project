@@ -34,7 +34,7 @@ A prototype that builds conversations from drawing-detection summaries and visua
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
 
-**Read the published paper:** The paper by 곽윤석·김남기 was published in Journal of KIIT 24(10), pages 77–84, on 2026-10-31.
+**Read the published paper:** The paper by Yunsuk Kwak and Namgi Kim was published in Journal of KIIT 24(10), pages 77–84, on 2026-10-31.
 
 Read the complete 8-page published version through the [official DOI page](https://doi.org/10.14801/jkiit.2026.24.10.77).
 
@@ -61,14 +61,14 @@ Field: Computer vision and NLP › Connecting detection with language models ›
 
 An 8-page manuscript describing an object-detection/conversation design, detection metrics, and user evaluation.
 
-The same materials were used for training and validation, yielding approximately 0.92 mAP50 and 0.78 mAP50-95.
+The same materials were used for training and validation, yielding approximately 0.92 mAP50 and 0.78 mAP50-95. The 32-person simulation and the score arrays are documented with the earlier revisions.
 
 Drawing analysis and text questions use separate app calls. Evaluation on independent materials and in clinical settings remains future work.
 
 - Page 5 summarizes approximately 0.92 mAP50 and 0.78 mAP50-95 obtained with the same training/validation materials.
 - The dialogue design and evaluation on page 6 are distinguished from the app's two actual request paths. The Revision 4 notebook separately creates this study's evaluation figures.
 
-**Materials:** [Base app (Korean source)](../docs/versions/base.md) · [Revision 4 (Korean source)](../docs/versions/first.md) · [Final manuscript (Korean source)](../docs/versions/latest.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
+**Materials:** [Base app](docs/revisions/app.md) · [한국어](../docs/versions/base.md) · [Revision 4](docs/revisions/paper-4.md) · [한국어](../docs/versions/first.md) · [Final manuscript](docs/revisions/paper-5.md) · [한국어](../docs/versions/latest.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
 
 <a name="preview"></a>
 
@@ -113,12 +113,12 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| **[Revision 1 manuscript (Korean source)](../docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>A 4-page manuscript stage connecting four modules—drawing input, object detection, language model, and PDF—from an initial research question about art therapy for patients with depression. | [Folder](../%EB%85%BC%EB%AC%B8/1%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-1.diff) |
-| **[Revision 2 manuscript (Korean source)](../docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>A 4-page stage retaining the Revision 1 architecture while refining the abstract, contributions, and module descriptions and specifying evaluation items and result tables. | [Folder](../%EB%85%BC%EB%AC%B8/2%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-2.diff) |
-| **[Revision 3 manuscript (Korean source)](../docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>A 6-page stage changing the title to an object-detection/generative-language-model drawing psychological-analysis system and expanding data, conversation, and report structure. | [Folder](../%EB%85%BC%EB%AC%B8/3%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-3.diff) |
-| **[Revision 4 (Korean source)](../docs/revisions/paper-4.md)** | <a id="layout18-table-4-row-4-field-1"></a>An evaluation-visualization stage presenting 32-score arrays for emotional appropriateness, language naturalness, and empathy through descriptive statistics and box plots. It also clarifies detection-metric interpretation and implementation paths in the 8-page manuscript. | [Folder](../4%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-4.diff) |
-| [Revision 5 · Final revised manuscript (Korean source)](../docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>An 8-page final revision retaining the research text on drawing psychological analysis using object detection and generative language models while revising affiliations, bibliographic details, and author biographies. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-5.diff) |
-| **[Drawing materials · Base app (Korean source)](../docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>A notebook app connecting drawing upload → YOLO detection presence → counseling-style message → PDF in Gradio.<br>The text-question button handles a separate request. | [Folder](../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[Full comparison](../docs/revision-diffs/app.diff) |
+| **[Revision 1 manuscript](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>A 4-page manuscript stage connecting four modules—drawing input, object detection, language model, and PDF—from an initial research question about art therapy for patients with depression. | [Folder](../%EB%85%BC%EB%AC%B8/1%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-1.diff) |
+| **[Revision 2 manuscript](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md)** | <a id="layout18-table-4-row-2-field-1"></a>A 4-page stage retaining the Revision 1 architecture while refining the abstract, contributions, and module descriptions and specifying evaluation items and result tables. | [Folder](../%EB%85%BC%EB%AC%B8/2%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-2.diff) |
+| **[Revision 3 manuscript](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>A 6-page stage changing the title to an object-detection/generative-language-model drawing psychological-analysis system and expanding data, conversation, and report structure. | [Folder](../%EB%85%BC%EB%AC%B8/3%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-3.diff) |
+| **[Revision 4](docs/revisions/paper-4.md) · [한국어](../docs/revisions/paper-4.md)** | <a id="layout18-table-4-row-4-field-1"></a>An evaluation-visualization stage presenting 32-score arrays for emotional appropriateness, language naturalness, and empathy through descriptive statistics and box plots. It also clarifies detection-metric interpretation and implementation paths in the 8-page manuscript. | [Folder](../4%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/paper-4.diff) |
+| [Revision 5 · Final revised manuscript](docs/revisions/paper-5.md) · [한국어](../docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>An 8-page final revision retaining the research text on drawing psychological analysis using object detection and generative language models while revising affiliations, bibliographic details, and author biographies. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-5.diff) |
+| **[Drawing materials · Base app](docs/revisions/app.md) · [한국어](../docs/revisions/app.md)** | <a id="layout18-table-4-row-6-field-1"></a>A notebook app connecting drawing upload → YOLO detection presence → counseling-style message → PDF in Gradio.<br>The text-question button handles a separate request. | [Folder](../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C)<br>[Full comparison](../docs/revision-diffs/app.diff) |
 
 <a name="introduction"></a>
 
@@ -349,7 +349,7 @@ Evaluation meaning follows each stage's stated scope. Do not retroactively prese
 | **Implementation versus manuscript** | Public-app drawing analysis and text questions are separate calls, distinct from the manuscript's integrated-dialogue design. |
 | **Effect evaluation** | Scores and simulation evaluations do not establish actual clinical treatment effects. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-1.md) · [Full comparison for this stage](../docs/revision-diffs/paper-1.diff)
+[Files, key definitions, and reading order](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md) · [Full comparison for this stage](../docs/revision-diffs/paper-1.diff)
 
 <a id="️-2차-원고--대화-평가-항목과-결과표-정리"></a>
 
@@ -388,7 +388,7 @@ Evaluation meaning follows each stage's stated scope. Do not retroactively prese
 | **Implementation versus manuscript** | Public-app drawing analysis and text questions are separate calls, distinct from the manuscript's integrated-dialogue design. |
 | **Effect evaluation** | Scores and simulation evaluations do not establish actual clinical treatment effects. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-2.md) · [Full comparison for this stage](../docs/revision-diffs/paper-2.diff)
+[Files, key definitions, and reading order](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md) · [Full comparison for this stage](../docs/revision-diffs/paper-2.diff)
 
 <a id="️-3차-원고--객체-검출-기반-그림-심리분석-시스템"></a>
 
@@ -427,7 +427,7 @@ Evaluation meaning follows each stage's stated scope. Do not retroactively prese
 | **Implementation versus manuscript** | Public-app drawing analysis and text questions are separate calls, distinct from the manuscript's integrated-dialogue design. |
 | **Effect evaluation** | Scores and simulation evaluations do not establish actual clinical treatment effects. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-3.md) · [Full comparison for this stage](../docs/revision-diffs/paper-3.diff)
+[Files, key definitions, and reading order](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md) · [Full comparison for this stage](../docs/revision-diffs/paper-3.diff)
 
 <a id="-4차--평가-점수와-그림-5-시각화"></a>
 
@@ -468,7 +468,7 @@ The code arrays are not verified respondent-level original responses or clinical
 | <a id="layout18-table-21-row-2"></a> Execution environment | apt and google.colab file downloads are Colab-specific.<br>Set fonts and save paths for local execution. |
 | <a id="layout18-table-21-row-3"></a> Evaluation meaning | Box plots show qualitative-score distributions, not independent clinical-trial results. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-4.md) · [Full comparison for this stage](../docs/revision-diffs/paper-4.diff)
+[Files, key definitions, and reading order](docs/revisions/paper-4.md) · [한국어](../docs/revisions/paper-4.md) · [Full comparison for this stage](../docs/revision-diffs/paper-4.diff)
 
 <a id="️-5차--연구-본문과-서지-표기를-마무리한-최종-원고"></a>
 
@@ -507,7 +507,7 @@ Evaluation meaning follows each stage's stated scope. Do not retroactively prese
 | **Implementation versus manuscript** | Public-app drawing analysis and text questions are separate calls, distinct from the manuscript's integrated-dialogue design. |
 | **Effect evaluation** | Scores and simulation evaluations do not establish actual clinical treatment effects. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-5.md) · [Full comparison for this stage](../docs/revision-diffs/paper-5.diff)
+[Files, key definitions, and reading order](docs/revisions/paper-5.md) · [한국어](../docs/revisions/paper-5.md) · [Full comparison for this stage](../docs/revision-diffs/paper-5.diff)
 
 <a id="-그림-자료--대화와-pdf를-연결하는-기본-앱"></a>
 
@@ -546,7 +546,7 @@ The output image is the input RGB image, not a newly annotated one. An API-excep
 | **Initialization** | API key, weights, input folder, and font are required. |
 | **Research scope** | Distinguish the manuscript's integrated-counseling design from the actual two-call implementation; do not interpret it as treatment efficacy. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/revisions/app.md) · [Full comparison for this stage](../docs/revision-diffs/app.diff)
+[Files, key definitions, and reading order](docs/revisions/app.md) · [한국어](../docs/revisions/app.md) · [Full comparison for this stage](../docs/revision-diffs/app.diff)
 
 [Changes to the revision guides (Korean source)](../docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

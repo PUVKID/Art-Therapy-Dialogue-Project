@@ -24,7 +24,7 @@
 
 </details>
 
-**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77 –84 쪽, 2026-10-31에 게재되었습니다.
+**논문 읽기:** 곽윤석·김남기의 논문은 Journal of KIIT 24(10), 77–84쪽, 2026-10-31에 게재되었습니다.
 
 전체 8쪽 게재본은 [공식 DOI 페이지](https://doi.org/10.14801/jkiit.2026.24.10.77)에서 읽을 수 있습니다.
 
@@ -35,9 +35,9 @@
 과거 차수의 파일 구성도·해시·쪽 수는 해당 투고 자료의 이력으로 읽어 주세요.
 <!-- reading-levels17:end -->
 
-그림 업로드 →YOLO 탐지 여부 →상담형 메시지 →PDF를 Gradio 화면에서 연결하는 노트북 앱입니다. 텍스트 질문 버튼은 별도 요청을 처리합니다.
+그림 업로드 → YOLO 탐지 여부 → 상담형 메시지 → PDF를 Gradio 화면에서 연결하는 노트북 앱입니다. 텍스트 질문 버튼은 별도 요청을 처리합니다.
 
-[목적·구성·사용법·결과의 상세 안내](../revisions/app.md) · [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md)
+[목적·구성·사용법·결과의 상세 안내](../revisions/app.md) · [English](../../en/docs/revisions/app.md) · [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md)
 
 <a id="-이-자료를-읽는-순서"></a>
 
@@ -69,4 +69,4 @@
 
 그림 전체에 대한 이해나 심리 진단 정확도를 의미하지 않습니다.
 
-[전체 설명으로 이동](../revisions/app.md)
+[전체 설명으로 이동](../revisions/app.md) · [English](../../en/docs/revisions/app.md)
