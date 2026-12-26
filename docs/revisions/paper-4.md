@@ -36,7 +36,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-1) · [이전 · 3차 원고·객체 검출 기반 그림 심리 분석 시스템](paper-3.md#user-content-reading-level-1) · [다음 · 5차·연구 본문과 서지 표기를 마무리한 최종 원고](paper-5.md#user-content-reading-level-1)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md)
 
@@ -136,7 +136,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-2) · [이전 · 3차 원고·객체 검출 기반 그림 심리 분석 시스템](paper-3.md#user-content-reading-level-2) · [다음 · 5차·연구 본문과 서지 표기를 마무리한 최종 원고](paper-5.md#user-content-reading-level-2)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md)
 
@@ -240,7 +240,7 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-3) · [이전 · 3차 원고·객체 검출 기반 그림 심리 분석 시스템](paper-3.md#user-content-reading-level-3) · [다음 · 5차·연구 본문과 서지 표기를 마무리한 최종 원고](paper-5.md#user-content-reading-level-3)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md)
 
@@ -342,7 +342,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-4) · [이전 · 3차 원고·객체 검출 기반 그림 심리 분석 시스템](paper-3.md#user-content-reading-level-4) · [다음 · 5차·연구 본문과 서지 표기를 마무리한 최종 원고](paper-5.md#user-content-reading-level-4)
 
 [이 수준의 프로젝트 전체 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md)
 
@@ -442,7 +442,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/paper-4.md#user-content-reading-level-5) · [이전 · 3차 원고·객체 검출 기반 그림 심리 분석 시스템](paper-3.md#user-content-reading-level-5) · [다음 · 5차·연구 본문과 서지 표기를 마무리한 최종 원고](paper-5.md#user-content-reading-level-5)
 
 [전문가 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)
 
