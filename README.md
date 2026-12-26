@@ -55,7 +55,7 @@
 
 [핵심 구성](#input-processing-output)
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -82,9 +82,9 @@
 
 [게재 논문 정보 (DOI)](https://doi.org/10.14801/jkiit.2026.24.10.77)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -97,7 +97,7 @@
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -107,7 +107,7 @@
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -122,7 +122,7 @@
 
 <a name="introduction"></a>
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -147,9 +147,9 @@ flowchart LR
     F --> G[평가 항목 박스플롯]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
-<a id="-저장소-구성"></a>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -214,7 +214,7 @@ flowchart LR
 
 <a name="implementation"></a>
 
-<a id="-주요-기술"></a>
+<div id="-주요-기술"></div>
 
 ## 주요 기술
 
@@ -224,9 +224,9 @@ flowchart LR
 
 평가 노트북은 NumPy와 Matplotlib를 사용하고, `ddof=1`의 표본 표준 편차를 계산합니다. Google Colab의 폰트 설치·파일 다운로드 기능을 사용하므로 일반 로컬 Jupyter에서는 해당 셀의 실행 환경을 따로 맞춰야합니다.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
-<a id="-빠른-시작"></a>
+<div id="-빠른-시작"></div>
 
 ## 빠른 시작
 
@@ -246,9 +246,9 @@ python -m jupyter lab
 
 학습 가중치, 사용자 원본 그림과 개별 평가 응답지는 공개 사본에 포함하지 않습니다. API 사용은 실행자의 서비스 설정과 이용 조건에 따릅니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
-<a id="-데이터-구성과-평가-항목"></a>
+<div id="-데이터-구성과-평가-항목"></div>
 
 ## 데이터 구성과 평가 항목
 
@@ -262,7 +262,7 @@ python -m jupyter lab
 
 <a name="troubleshooting"></a>
 
-<a id="️-문제-해결"></a>
+<div id="️-문제-해결"></div>
 
 ## 문제 해결
 
@@ -278,7 +278,7 @@ python -m jupyter lab
 
 대화형 프로토타입과 평가 자료를 함께 살펴봅니다.
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -294,7 +294,7 @@ python -m jupyter lab
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 

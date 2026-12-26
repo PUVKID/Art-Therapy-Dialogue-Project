@@ -82,7 +82,7 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 [Publication details (DOI)](https://doi.org/10.14801/jkiit.2026.24.10.77)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -147,7 +147,7 @@ flowchart LR
     F --> G[Evaluation-item box plots]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a id="-저장소-구성"></a>
 
@@ -234,7 +234,7 @@ Earlier conversation history is not sent automatically either.
 
 The evaluation notebook uses NumPy and Matplotlib and calculates sample standard deviation with `ddof=1`. Its font-installation and file-download features depend on Google Colab; configure those cells separately for ordinary local Jupyter.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a id="-빠른-시작"></a>
 
@@ -258,7 +258,7 @@ Training weights, original user drawings, and individual evaluation-response she
 
 API use follows the executor's service configuration and usage terms.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a id="-데이터-구성과-평가-항목"></a>
 
