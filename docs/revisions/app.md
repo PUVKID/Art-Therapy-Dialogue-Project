@@ -460,7 +460,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 [목적](#purpose) · [기능](#features) · [입출력](#flow) · [구성](#files) · [준비](#setup) · [사용법](#usage) · [결과](#results) · [제약](#limits) · [변경](#changes)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-단계에서-하는-일"></a>
 
@@ -470,7 +470,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 그림 원본이나 상세 좌표를 언어 모델이 직접 보는 요청과는 구분됩니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a id="-주요-기능과-처리-방식"></a>
 
@@ -483,7 +483,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | **별도 질문** | ask_gpt는 질문 한 건만 보내며 이전 그림·대화 이력을 자동 결합하지 않습니다. |
 | **PDF** | build_pdf가 분석 요약·생성 메시지·입력 그림을 A4에 저장합니다. |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -495,7 +495,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | **탐지 요약** | gpt-4o-mini 텍스트 요청 | 상담형 메시지 |
 | **그림·요약·메시지** | FPDF 문서 생성 | 입력 그림 표시와 PDF 다운로드 |
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-파일과-핵심-처리"></a>
 
@@ -517,7 +517,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | :--- | :--- |
 | <a id="layout18-table-20-row-1"></a> [그림 자료/app.ipynb](../../%EA%B7%B8%EB%A6%BC%20%EC%9E%90%EB%A3%8C/app.ipynb) | 셀 4: `build_pdf`<br>셀 5: `analyze_and_suggest`<br>셀 6: `ask_gpt` |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a id="️-환경과-설정"></a>
 
@@ -530,7 +530,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | **인증** | 본인 환경의 OPENAI_API_KEY |
 | **입출력** | input/temp.jpg·result/report.pdf |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-준비와-사용-순서"></a>
 
@@ -543,7 +543,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 3. Gradio 화면에서 그림을 올려 분석 버튼을 누르고 메시지와 PDF를 확인합니다.
 4. 오른쪽 질문은 독립 요청으로 사용하고 필요한 결과는 다음 실행 전에 별도로 보관합니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과를-읽는-방법"></a>
 
@@ -555,7 +555,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 
 출력 이미지는 상자를 새로 그린 것이 아니라 입력 RGB입니다. API 예외 문자열이 메시지와 PDF에 들어갈 수 있으므로 정상 응답인지 확인합니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
@@ -567,7 +567,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 | **초기화** | API 키·가중치·입력 폴더·폰트가 필요합니다. |
 | **연구범위** | 원고의 통합 상담 설계와 실제 두 호출 구성을 구분하며 치료 효과로 판정하지 않습니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a id="-이전-단계와의-변화"></a>
 
