@@ -28,7 +28,7 @@
 과거 차수의 파일 구성도·해시·쪽 수는 해당 투고 자료의 이력으로 읽어 주세요.
 
 <details open>
-<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
+<summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
 <div id="reading-level-1"></div>
 
@@ -128,7 +128,7 @@
 </details>
 
 <details>
-<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
+<summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
 <div id="reading-level-2"></div>
 
@@ -232,7 +232,7 @@ analyze_and_suggest는 그림 저장·YOLO·요약·생성을 연결합니다. a
 </details>
 
 <details>
-<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
+<summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
 <div id="reading-level-3"></div>
 
@@ -334,7 +334,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
+<summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
 <div id="reading-level-4"></div>
 
@@ -434,7 +434,7 @@ Colab용 폰트·다운로드와 로컬 저장 경로도 구분합니다.
 </details>
 
 <details>
-<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
+<summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
 <div id="reading-level-5"></div>
 
