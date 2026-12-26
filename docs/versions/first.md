@@ -8,7 +8,9 @@
 
 <a id="-4차"></a>
 
-# 4차
+# 4차 · 평가 점수와 그림 5 시각화
+
+<div id="4차"></div>
 
 <!-- reading-levels17:start -->
 <details>
