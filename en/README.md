@@ -80,7 +80,7 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 **Original research diagram** — System architecture connecting drawing input, object detection, conversation, and PDF reports.
 
-[Open the source](https://doi.org/10.14801/jkiit.2026.24.10.77)
+[Publication details (DOI)](https://doi.org/10.14801/jkiit.2026.24.10.77)
 
 <a name="input-processing-output"></a>
 
@@ -101,7 +101,7 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 ## Paper and current materials
 
-| Material | Original source |
+| Material | Publication page |
 | :--- | :--- |
 | **Final paper · Drawing psychological analysis** | [Official publication page](https://doi.org/10.14801/jkiit.2026.24.10.77) |
 
