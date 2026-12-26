@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The fourth revision visualizes scores for emotional appropriateness, language na
 
 [Same level in Korean](../../../docs/revisions/paper-4.md#user-content-reading-level-1) · [Previous manuscript](paper-3.md#user-content-reading-level-1) · [Next manuscript](paper-5.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ Each supplied array contains 32 scores. The plotting notebook summarizes their d
 
 [Same level in Korean](../../../docs/revisions/paper-4.md#user-content-reading-level-2) · [Previous manuscript](paper-3.md#user-content-reading-level-2) · [Next manuscript](paper-5.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ The rounded means of the supplied arrays are 4.6, 4.8 and 4.5 in that order. Use
 
 [Same level in Korean](../../../docs/revisions/paper-4.md#user-content-reading-level-3) · [Previous manuscript](paper-3.md#user-content-reading-level-3) · [Next manuscript](paper-5.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ Recomputing a plot from those arrays verifies the visualization and arithmetic. 
 
 [Same level in Korean](../../../docs/revisions/paper-4.md#user-content-reading-level-4) · [Previous manuscript](paper-3.md#user-content-reading-level-4) · [Next manuscript](paper-5.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The base notebook provides a Gradio interface for uploading a drawing, generatin
 
 [Same level in Korean](../../../docs/revisions/app.md#user-content-reading-level-1) · [Final manuscript](paper-5.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The image-processing path sends a detection summary to the language-model reques
 
 [Same level in Korean](../../../docs/revisions/app.md#user-content-reading-level-2) · [Final manuscript](paper-5.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ For the notebook workflow, review the model, font, input and output settings bef
 
 [Same level in Korean](../../../docs/revisions/app.md#user-content-reading-level-3) · [Final manuscript](paper-5.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The report includes the input drawing, analysis summary and generated message. T
 
 [Same level in Korean](../../../docs/revisions/app.md#user-content-reading-level-4) · [Final manuscript](paper-5.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 
