@@ -199,7 +199,7 @@ Independent evaluation on actual user drawings and clinical effects remains futu
 
 Earlier 4-page manuscripts describe qualitative evaluation; the final manuscript provides more specific model and prompt configurations.
 
-The manuscript title is <strong>“객체 검출과 생성형 언어모델을 결합한 상호작용 기반 그림 심리분석 시스템의 설계 및 구현”</strong> (design and implementation of an interactive drawing psychological-analysis system combining object detection and generative language models), by 곽윤석·김남기.
+The manuscript by Yunsuk Kwak and Namgi Kim is titled <strong>“Design and implementation of an interactive system for psychological analysis of drawings using object detection and generative language models”</strong> in English translation. Original Korean title: <span lang="ko">“객체 검출과 생성형 언어모델을 결합한 상호작용 기반 그림 심리분석 시스템의 설계 및 구현”</span>.
 
 Revision 4 retains volume, issue, and receipt-date placeholders, while Revision 5 supplies specific dates and volume 24·issue 10.
 
