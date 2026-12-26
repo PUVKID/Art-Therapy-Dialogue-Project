@@ -36,7 +36,7 @@ A prototype that builds conversations from drawing-detection summaries and visua
 
 **Read the published paper:** The paper by Yunsuk Kwak and Namgi Kim was published in Journal of KIIT 24(10), pages 77–84, on 2026-10-31.
 
-Read the complete 8-page published version through the [official DOI page](https://doi.org/10.14801/jkiit.2026.24.10.77).
+The [official DOI link](https://doi.org/10.14801/jkiit.2026.24.10.77) leads to the publication details and abstract of the eight-page paper. On DBpia, full-text access follows the service’s terms.
 
 The HWP is the earlier submission manuscript.
 
