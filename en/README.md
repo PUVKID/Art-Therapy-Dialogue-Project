@@ -74,7 +74,7 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 
 <div align="center">
 
-![Original research diagram](../%EC%9E%90%EB%A3%8C/4%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%EA%B7%B8%EB%A6%BC%201.png)
+![Research system flow from drawing and counseling text inputs to object detection, dialogue feedback and a PDF report](../%EC%9E%90%EB%A3%8C/4%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%EA%B7%B8%EB%A6%BC%201.png)
 
 </div>
 

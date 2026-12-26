@@ -74,7 +74,7 @@
 
 <div align="center">
 
-![연구 원본 그림](%EC%9E%90%EB%A3%8C/4%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%EA%B7%B8%EB%A6%BC%201.png)
+![그림과 상담 텍스트 입력에서 객체 탐지, 대화 응답, PDF 보고서로 이어지는 연구 시스템 흐름도](%EC%9E%90%EB%A3%8C/4%EC%B0%A8/%EA%B7%B8%EB%A6%BC/%EA%B7%B8%EB%A6%BC%201.png)
 
 </div>
 
