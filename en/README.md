@@ -138,6 +138,11 @@ The evaluation notebook calculates values and distributions for emotional approp
 | **Evaluation statistics** | Calculate mean, median, sample standard deviation, and quartiles |
 | **Evaluation visualization** | Box plots for three evaluation items and PNG output |
 
+![Flow diagram · Drawing input → YOLO detection presence → Conversation message → PDF report → Evaluation-score arrays → Descriptive statistics → Evaluation-item box plots](../docs/images/portfolio-flow/cd2a7e9318f38b65.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Drawing input] --> B[YOLO detection presence]
@@ -146,6 +151,8 @@ flowchart LR
     E[Evaluation-score arrays] --> F[Descriptive statistics]
     F --> G[Evaluation-item box plots]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
