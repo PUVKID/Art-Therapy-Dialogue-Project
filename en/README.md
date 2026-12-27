@@ -105,7 +105,7 @@ Drawing analysis and text questions use separate app calls. Evaluation on indepe
 | :--- | :--- |
 | **Final paper · Drawing psychological analysis** | [Official publication page](https://doi.org/10.14801/jkiit.2026.24.10.77) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 

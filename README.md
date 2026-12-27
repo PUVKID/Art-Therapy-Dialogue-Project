@@ -105,7 +105,7 @@
 | :--- | :---: |
 | **최종 논문 · 그림 심리분석** | [공식 게재 페이지](https://doi.org/10.14801/jkiit.2026.24.10.77) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 
