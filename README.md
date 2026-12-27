@@ -138,7 +138,7 @@
 | **평가 통계** | 평균·중앙값·표본 표준편차·사분위수 계산 |
 | **평가 시각화** | 세 평가 항목의 박스플롯과 PNG 출력 |
 
-![흐름도 · 그림 입력 → YOLO 탐지 여부 → 대화 메시지 → PDF 리포트 → 평가 점수 배열 → 기술통계 → 평가 항목 박스플롯](docs/images/portfolio-flow/2f00a7d780d5eac6.png)
+![흐름도 구성 요소: 그림 입력, YOLO 탐지 여부, 대화 메시지, PDF 리포트, 평가 점수 배열, 기술통계, 평가 항목 박스플롯](docs/images/portfolio-flow/2f00a7d780d5eac6.png)
 
 <details>
 <summary>Mermaid 원문</summary>
