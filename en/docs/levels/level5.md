@@ -13,7 +13,7 @@
 | Record | What it can show |
 | --- | --- |
 | Detection fit | Approximate mAP50 of 0.92 and mAP50–95 of 0.78 using the training materials for validation. |
-| Simulation description | The manuscript describes a 32-person simulation; read its protocol separately from the score arrays. |
+| Simulation description | Earlier manuscript revisions describe a 32-person simulation. Read that description separately from the notebook’s stored score arrays and the journal article’s detector-fit results. |
 | Score arrays and plots | Reproducible descriptive statistics for the supplied values, without independent participant provenance. |
 | Prototype | The app's actual requests and output, without clinical efficacy validation. |
 

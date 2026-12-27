@@ -59,9 +59,9 @@ Field: Computer vision and NLP › Connecting detection with language models ›
 
 ## Research overview
 
-An 8-page manuscript describing an object-detection/conversation design, detection metrics, and user evaluation.
+The eight-page journal article describes the drawing-to-dialogue design and the detector’s fit on the training data.
 
-The same materials were used for training and validation, yielding approximately 0.92 mAP50 and 0.78 mAP50-95. The 32-person simulation and the score arrays are documented with the earlier revisions.
+The same materials were used for training and validation, yielding approximately 0.92 mAP50 and 0.78 mAP50-95. Earlier revisions document a 32-person simulation separately from the stored score arrays. Those records do not establish clinical effectiveness.
 
 Drawing analysis and text questions use separate app calls. Evaluation on independent materials and in clinical settings remains future work.
 
